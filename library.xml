@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<!DOCTYPE library SYSTEM "lib.dtd">
+
+<library>	
+  <book>
+    <bid bno="100"/>
+    <title>Java Programming</title>
+    <author>Herbert Schildt</author>
+    <pub>McGraw Hill</pub>
+    <cover make="hardbound"/>
+    <pages>550</pages>
+    <rating quality="good"/>
+    <value mkt="retail" price="350.00"/>
+    <location place="CVSR"/>
+    <comment>Core Java concepts for beginners.</comment>
+  </book>
+
+  <book>
+    <bid bno="101"/>
+    <title>C++ Basics</title>
+    <author>Bjarne Stroustrup</author>
+    <pub>Pearson</pub>
+    <cover make="paperbound"/>
+    <pages>480</pages>
+    <rating quality="excellent"/>
+    <value mkt="market" price="400.00"/>
+    <location place="CVSR"/>
+  </book>
+
+  <book>
+    <bid bno="102"/>
+    <title>Web Technologies</title>
+    <author>Ramesh Bangia</author>
+    <pub>BPB Publications</pub>
+    <cover make="hardbound"/>
+    <pages>300</pages>
+    <rating quality="avg"/>
+    <value mkt="wholesale" price="250.00"/>
+    <location place="CVSR"/>
+  </book>
+</library>
